@@ -8,3 +8,8 @@
     height: 350px; */
     transform: scale(1.5);
 }
+
+/* html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+} */

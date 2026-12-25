@@ -6,7 +6,7 @@ import Navbar from 'react-bootstrap/Navbar';
 
 function NavbarCom() {
   return (
-    <div>
+    <>
         <Navbar bg="success" data-bs-theme="light" expand="md" className='sticky-top'>
         <Container>
           <Navbar.Brand href="#home">PORTFOLIO</Navbar.Brand>
@@ -19,7 +19,7 @@ function NavbarCom() {
           </Nav>
         </Container>
       </Navbar>
-    </div>
+    </>
   )
 }
 
