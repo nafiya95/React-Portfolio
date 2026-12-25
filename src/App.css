@@ -1,0 +1,10 @@
+#profile{
+    /* transition: width 2s,height 2s; */
+    transition: transform 1s;
+}
+
+#profile:hover{
+    /* width: 150px;
+    height: 350px; */
+    transform: scale(1.5);
+}
